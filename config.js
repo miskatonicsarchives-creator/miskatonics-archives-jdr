@@ -3,6 +3,6 @@
 // FOLDER_ID : identifiant du dossier Drive partagé « à toute personne disposant du lien »
 //             (la partie après /folders/ dans l'adresse du dossier).
 window.CONFIG = {
-  API_KEY: "",
+  API_KEY: "AIzaSyD_jzg19pnX-MNqh_qO3h8MZchBf1SEILc",
   FOLDER_ID: "",
 };
