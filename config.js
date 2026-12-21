@@ -14,6 +14,6 @@
 //       Laissez WORKER_URL vide.
 window.CONFIG = {
   FOLDER_ID: "1z2NncmSkZuqWggvqCzcTH8zdEiINB13N",
-  WORKER_URL: "https://kinginyellow.miskatonicsarchives.workers.dev",
-  API_KEY: "",
+  WORKER_URL: "",
+  API_KEY: "https://kinginyellow.miskatonicsarchives.workers.dev",
 };
