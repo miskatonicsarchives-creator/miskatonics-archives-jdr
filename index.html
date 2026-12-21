@@ -81,6 +81,22 @@
     </div>
   </section>
 
+  <!-- ───────── Mini-lecteur (bibliothèque, dès qu'une histoire est lancée) ───────── -->
+  <footer id="mini" class="mini" hidden>
+    <div class="mini-progress"><span id="miniBar"></span></div>
+    <button id="miniOpen" class="mini-info" type="button" aria-label="Ouvrir le lecteur">
+      <span id="miniCover" class="mini-cover"></span>
+      <span class="mini-txt"><span id="miniTitle" class="mini-t"></span><span id="miniSub" class="mini-s"></span></span>
+    </button>
+    <div class="mini-controls">
+      <button id="miniPrev" class="icon-btn" type="button" aria-label="Morceau précédent"></button>
+      <button id="miniBack" class="icon-btn skip" type="button" aria-label="Reculer de 15 secondes"></button>
+      <button id="miniPlay" class="play-btn mini-play" type="button" aria-label="Lecture"></button>
+      <button id="miniFwd" class="icon-btn skip fwd" type="button" aria-label="Avancer de 15 secondes"></button>
+      <button id="miniNext" class="icon-btn" type="button" aria-label="Morceau suivant"></button>
+    </div>
+  </footer>
+
   <!-- ───────── Écran de chargement : logo et lumière tamisée oscillante ───────── -->
   <div id="loader" class="loader on" role="status" aria-live="polite">
     <div class="loader-glow"></div>

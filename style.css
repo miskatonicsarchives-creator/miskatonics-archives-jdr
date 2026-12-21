@@ -311,6 +311,39 @@ button { font: inherit; color: inherit; }
   .tracks li.cur .n, .tracks li.cur .tt { color: var(--primary); }
 }
 
+/* ── Mini-lecteur (pied de page de la bibliothèque) ── */
+.mini {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 40;
+  padding: 8px calc(10px + var(--safe-r)) calc(8px + var(--safe-b)) calc(10px + var(--safe-l));
+  background: linear-gradient(180deg, var(--bar-top), var(--bar-bot));
+  color: var(--bar-text);
+  border-top: 2px solid var(--gold);
+  box-shadow: 0 -4px 14px var(--shadow);
+}
+.mini[hidden] { display: none; }
+body.has-mini #content { padding-bottom: calc(150px + var(--safe-b)); }
+body.has-mini .toast { bottom: calc(var(--safe-b) + 160px); }
+.mini-progress { position: absolute; left: 0; right: 0; top: -2px; height: 3px; background: rgba(0, 0, 0, 0.35); }
+.mini-progress span { display: block; height: 100%; width: 0; background: #e8c877; }
+.mini-info {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 2px 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer;
+}
+.mini-cover { width: 40px; height: 40px; flex: none; border-radius: 4px; overflow: hidden; border: 1px solid var(--gold); background: var(--bar-bot); }
+.mini-cover .cover { width: 100%; height: 100%; object-fit: cover; display: block; border: 0; border-radius: 0; box-shadow: none; aspect-ratio: auto; }
+.mini-txt { display: flex; flex-direction: column; min-width: 0; }
+.mini-t { font-family: var(--serif); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-s { font-size: 0.8rem; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-controls { display: flex; align-items: center; justify-content: space-between; max-width: 380px; margin: 4px auto 0; }
+.mini .icon-btn { color: var(--bar-text); width: 46px; height: 46px; }
+.mini .icon-btn svg { width: 30px; height: 30px; }
+.mini .skip svg { width: 36px; height: 36px; }
+.mini .skip .n { font-size: 10px; }
+.mini-play { width: 54px; height: 54px; background: var(--gold); color: #1a1408; border-color: #e8c877; }
+.mini-play svg { width: 32px; height: 32px; }
+
 /* ── Message temporaire ── */
 .toast {
   position: fixed;
